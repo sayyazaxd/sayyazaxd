@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Sayya
 
-<!--
-**sayyazaxd/sayyazaxd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student interested in **Web Application Security** and **API Security**.
 
-Here are some ideas to get you started:
+## Focus Areas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Web Application Security
+- API Security
+- OWASP Top 10
+- Access Control and IDOR
+- SQL Injection (SQLi)
+- Cross-Site Scripting (XSS)
+- Cross-Site Request Forgery (CSRF)
+- Vulnerability Research
+
+## Tools & Learning
+
+- Kali Linux
+- Burp Suite Community
+- Docker
+- OWASP Juice Shop
+- TryHackMe
+- CTF Practice
+
+## Hands-on Practice
+
+I use intentionally vulnerable applications and authorized training environments to understand vulnerabilities, document findings, and study remediation.
+
+My goal is to develop practical skills in web security research and responsible vulnerability disclosure.
+
+## Note
+
+Projects and findings published here are from learning labs or authorized testing environments. Practice exercises are not presented as real-world vulnerability discoveries.
